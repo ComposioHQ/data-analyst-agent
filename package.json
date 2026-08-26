@@ -21,11 +21,11 @@
     "*.{js,jsx,ts,tsx,json,css,md}": "prettier --write"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^2.0.56",
-    "@ai-sdk/google": "^2.0.46",
-    "@ai-sdk/mcp": "^0.0.11",
-    "@ai-sdk/openai": "^2.0.80",
-    "@ai-sdk/react": "^2.0.109",
+    "@ai-sdk/anthropic": "^4.0.11",
+    "@ai-sdk/google": "^4.0.11",
+    "@ai-sdk/mcp": "^2.0.10",
+    "@ai-sdk/openai": "^4.0.11",
+    "@ai-sdk/react": "^4.0.20",
     "@anthropic-ai/claude-agent-sdk": "^0.2.1",
     "@auth/drizzle-adapter": "^1.11.1",
     "@composio/core": "^0.3.0",
@@ -35,14 +35,14 @@
     "@langchain/mcp-adapters": "^1.1.1",
     "@langchain/openai": "^1.2.1",
     "@openai/agents": "^0.3.7",
-    "ai": "^5.0.108",
+    "ai": "^7.0.19",
     "clsx": "^2.1.1",
     "drizzle-kit": "^0.31.8",
-    "drizzle-orm": "^0.45.1",
+    "drizzle-orm": "^0.45.2",
     "langchain": "^1.2.6",
     "lucide-react": "^0.560.0",
     "nanoid": "^5.1.6",
-    "next": "16.0.7",
+    "next": "16.2.10",
     "next-auth": "^5.0.0-beta.30",
     "postgres": "^3.4.7",
     "react": "19.2.0",
@@ -68,6 +68,6 @@
     "prettier": "^3.7.4",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vitest": "^3.2.4"
+    "vitest": "^3.2.6"
   }
 }
